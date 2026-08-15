@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            background-color: beige;
+            border: 2px solid black;
+            width: 150px;
+            height: 50px;
+            align-items: end;
+        }
+        .container{
+            display: flex;
+            height: 100vh;
+            background-color: azure;
+            flex-direction: row;/*main-axis -if row*/ /* flex-direction: column;  /*cross-axis-if column */
+            justify-content:left; 
+          align-items:top; 
+        }
+        .Mysite{
+            flex-direction: column;
+            justify-content: flex-start;
+            height: 50px;
+            width: 300px;
+            
+        }
+        .box1{
+            flex-grow: 1;
+            
+        }
+        .box2{
+            flex-grow:1;
+             
+        }
+        .box3{
+            flex-grow: 1;
+        }
+        .box4{
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="box Mysite">Mysite</h1>
+        <h1 class="box Box1">Home</h1>
+        <h1 class="box Box2">About</h1>
+        <h1 class="box Box3">service</h1>
+        <h1 class="box Box4">contact</h1>
+    </div>
+</body>
+</html>

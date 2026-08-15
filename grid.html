@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-rows:100px 100px 100px;
+            grid-template-columns: 100px 100px 100px;
+            gap:10px;
+            background-color: rgba(108, 119, 155, 0.461);
+            align-items: center;
+        
+            
+        } 
+        .a{
+           
+            grid-column-start: 1;
+            grid-column-end: 7;
+        }
+        .b{
+            grid-row-start: 2 ;
+            grid-column-start:2;
+            grid-column-end: 7;
+        }
+        .c{
+            grid-row-start:2;
+            grid-column-start:1;
+            grid-row-end:4;
+            height: 150px; 
+             
+        }
+        .d{
+            grid-column-start:2;
+            grid-column-end:4;
+
+        }
+        .e{
+            grid-column-start:4;
+            grid-column-end:7;
+        }
+        .f{
+            grid-column-start: 1;
+            grid-column-end: 7;
+        }
+        /* .a{
+            grid-column: 1/7;
+        } */
+
+        .items{
+            background-color: rgba(220, 217, 225, 0.8);
+            border: 2px solid rgb(84, 2, 91);
+            padding: 20px;
+            font-size: 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="items a">Header</div>
+        <div class="items b">content 1</div>
+        <div class="items c"><h6>sidebar</h6></div>
+        <div class="items d">content3</div>
+        <div class="items e">content4</div>
+        <div class="items f">Footer</div>
+    </div> 
+</body>
+</html>

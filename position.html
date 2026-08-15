@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .fix{
+            position: fixed;
+            bottom: 100px;
+            right: 35%;
+        }
+        .box{
+          height: 500px;
+           
+        }
+        .box1{
+            height: 500px;
+        
+        }
+        .box2{
+            height: 500px; 
+        }
+
+        .parent{
+            position:relative;
+            height: 300px;
+            width: 300px;
+        } 
+        .child{
+            position: absolute;
+           right: 5px;
+           
+        } 
+        .sticky{
+            position: sticky;
+            bottom: 50px;
+            top:50px;
+          
+        }
+    </style>
+</head> 
+<body>
+    <div class="fix">Fixed position</div>
+    <div class="parent">
+        <div class="child">Hello</div>
+    </div>
+    <h1 class="box">Box</h1>
+    <div class="sticky">this is sticky element</div>
+    <h1 class="box">Box1</h1>
+    <h1 class="box">Box2</h1>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display:grid;
+            background-color: rgb(217, 229, 127);
+            grid-template-rows:100px 100px 100px 100px ;
+            grid-template-columns: 100px 100px 100px 100px ;
+            gap:10px;
+
+        }
+        .items{
+            background-color:rgb(192, 140, 140) ;
+    
+        }
+        .a{
+            grid-row:1/4;        
+        }
+        .b{
+            grid-column:2/4
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="items a">A</div>
+        <div class="items b">B</div>
+        <div class="items c">C</div>
+        <div class="items d">D</div>
+        <div class="items e">E</div>
+        <div class="items f">F</div>
+        
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            background-color: burlywood;
+            border: 2px solid black;
+            width: 100px;
+            height: 100px;
+        }
+        .container{
+            display: flex;
+            height: 100vh;
+            background-color: antiquewhite;
+            flex-direction: row;/*main-axis -if row*/ /* flex-direction: column;  /*cross-axis-if column */
+            justify-content:center; 
+          align-items: center; 
+        }
+        .box1{
+            flex-grow: 1;
+            flex-shrink:0;
+        }
+        .box2{
+            flex-grow:2;
+            flex-shrink: 0; 
+        }
+        .box3{
+            flex-grow: 5;
+        }
+        .box4{
+            flex-grow: 1;
+        }
+    </style>
+</head> 
+<body>
+    <div class="container">
+    <h1 class="box box1">1</h1>
+    <h1 class="box box2">2</h1>
+    <h1 class="box box3">3</h1>
+    <h1 class="box box4">4</h1>
+    </div>
+</body> 
+</body>
+</html>
