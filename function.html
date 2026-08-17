@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="title" style="color: blue;">are u stupid???</h1>
+    <button onclick="changeText()">yes</button>
+    <button id="btn">no</button>
+    <script>
+        let title=document.getElementById("title");
+        let button=document.getElementById("btn");
+        button.addEventListener('click',()=>{
+            notext();
+            title.style.color="red";
+        }) ;
+        function notext(){
+            document.getElementById("title")
+            .innerText="haha u funny bruh ik ur bakkaa dont lie";
+        }
+    </script>
+
+    <script>
+        function changeText(){
+        
+            document.getElementById("title").
+            innerText="yes obv ikkkk";
+            title.style.color="brown";
+
+        }
+    </script>
+ 
+    
+</body>
+</html>
