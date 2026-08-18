@@ -100,5 +100,5 @@ mixed.pop();
 console.log(mixed);
 mixed.unshift(10);//adds 10 to the start 
 console.log(mixed);
-mixed.shift();//removes 10 from start
+mixed.shift();//removes 10 from the start
 console.log(mixed);
